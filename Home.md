@@ -3,7 +3,7 @@ Welcome to the GameJamDmaSping2026 wiki!
 # Scope
 - On a Rocket Ship
 - 3 Rooms
-- 1st~~/3rd~~ Person
+- 1st ~~/3rd~~ Person
 - Single Player
 - Unity 6.4.4
 
