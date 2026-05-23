@@ -1,3 +1,4 @@
+1. Gray box 3 rooms in space ship layout.
 1. Bug appears at a random location in a room.
 1. Bug moves around randomly inside the room.
 1. Bug makes sound as it move around.
