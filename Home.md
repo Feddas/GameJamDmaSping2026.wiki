@@ -12,3 +12,5 @@ Welcome to the GameJamDmaSping2026 wiki!
 - Mini-games
     - Alerts (Among Us) Push Buttons
     - Simon Says
+
+<img width="739" height="357" alt="image" src="https://github.com/user-attachments/assets/ef6da27d-d670-4e8b-9626-2c57b8d1991e" />
